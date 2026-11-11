@@ -1,0 +1,15 @@
+build/
+build-*/
+.qtcreator/
+*.pro.user*
+.qmake.stash
+Makefile*
+*.exe
+*.dll
+*.o
+*.sqlite
+*.sqlite-*
+logs/
+exports/
+/界面验证/
+/说明.md

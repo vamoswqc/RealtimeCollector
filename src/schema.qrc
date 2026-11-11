@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/sql">
+        <file alias="t_sample.sql">../sql/t_sample.sql</file>
+    </qresource>
+</RCC>
